@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Tipos de Inputs</h1>
+    <form action="procesa.php">
+    <fieldset>
+        <legend>Datos personales</legend>
+    <p>
+        <label for="Nombre">Nombre:</label>
+        <input type="text" maxlength="6"
+        name="Nombre" required
+        placeholder="Escriba su nombre completo"
+        id="Nombre">
+    </p>
+    <p>
+        <label for="Población">Población:</label>
+        <input type="text" value="Alcázar de San Juan" maxlength="50"
+        name="Población" autofocus
+        id="Población">
+    </p>
+    <p>
+        <label for="Contraseña">Contraseña:</label>
+        <input type="password"
+        maxlength="6"
+        minlength="4"
+        name="Contraseña"
+        id="Contraseña">
+    </p>
+    <p>
+        <label for="Hombre">Hombre:</label>
+        <input type="radio" value="H"
+        checked id="Hombre" name="genero">
+        <label for="Mujer">Mujer:</label>
+        <input type="radio" value="M"
+        id="Mujer" name="genero"
+        >
+    </p>
+    <p>
+        <label for="Fumador">Fumador:</label>
+        <input type="checkbox" neme="fumador"
+        id="Fumafor">
+    </p>
+    </fieldset>
+    <p>
+        <label for="Provincia">Provincia:</label>
+        <select name="Provincia" id="Provincia">
+            <option value="AB">Albacete</option>
+            <option value="CR">Ciudad Real</option>
+            <option value="CU">Cuenca</option>
+            <option value="GU">Guadalajara</option>
+            <option value="TO">Toledo</option>
+        </select>
+        <p>
+            <label for="Observaciones">Observaciones:</label>
+            <textarea name="Observaciones"
+            cols="10" rows="6"
+            id="Observaciones">
+                Escriba algo...
+            </textarea>
+        </p>
+        <p>
+            <label for="color">Color:</label>
+            <input type="color" name="color"
+            id="color">
+        </p>
+        <p>
+            <label for="Fecha de nacimiento">Fecha de nacimiento:</label>
+            <input type="date" name="Fecha de nacimiento"
+            id="Fecha de nacimiento">
+        </p>
+        <p>
+            <label for="Edad">Edad:</label>
+            <input type="number" name="Edad"
+            id="Edad" min="0" max="100">
+        </p>
+        <p>
+            <label for="Email">Email:</label>
+            <input type="Email" name="Email"
+            id="Email">
+        </p>
+        <p>
+            <label for="Foto">Adjuntar foto:</label>
+            <input type="file" name="Foto"
+            id="Foto">
+        </p>
+    </p>
+
+    <!--Botones de envío y reset-->
+    <p>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Reiniciar Formulario"
+    </p>
+    </form>
+
+</body>
+</html>
